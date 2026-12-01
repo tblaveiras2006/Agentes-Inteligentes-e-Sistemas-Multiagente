@@ -1,0 +1,15 @@
+caso,equacao,entrada,esperado,obtido,correto
+1,2x + 3 = 11,x = 4,certo,certo,SIM
+2,3x - 5 = 10,x = 5,certo,certo,SIM
+3,4x + 8 = 20,x = 3,certo,certo,SIM
+4,2x + 3 = 11,2x = 14,sinal,sinal,SIM
+5,3x - 5 = 10,3x = 5,sinal,sinal,SIM
+6,4x + 8 = 20,4x = 28,sinal,sinal,SIM
+7,2x + 3 = 11,2x = 8,passo_certo,passo_certo,SIM
+8,3x - 5 = 10,3x = 15,passo_certo,passo_certo,SIM
+9,4x + 8 = 20,4x = 12,passo_certo,passo_certo,SIM
+10,2x + 3 = 11,,vazio,vazio,SIM
+11,2x + 3 = 11,"__import__(""os"")",formato,formato,SIM
+12,2x + 3 = 11,x = 123,solucao_errada,solucao_errada,SIM
+13,2x + 3 = 11,2x + 3 = 11,repetido,repetido,SIM
+14,2x + 3 = 11,x===4,formato,formato,SIM
